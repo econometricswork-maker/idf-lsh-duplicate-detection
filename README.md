@@ -4,6 +4,7 @@
 Finds duplicate TV listings across four Web shops. Products are represented by title shingles weighted by inverse document frequency (IDF), Locality-Sensitive Hashing (LSH) selects candidate pairs, and a logistic regression classifier decides which candidates are duplicates. Minhash and LSH are implemented from scratch.
 
 ## Structure
+- All files are in the `Text Mining/` folder.
 - `text.ipynb`: the whole pipeline, in order:
   - data cleaning and product representation (shingles, size, refresh rate and resolution tokens)
   - IDF weighting, minhash and LSH
